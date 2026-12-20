@@ -51,6 +51,12 @@ Installing from the repository includes the full shell styling in `shell.toml`. 
 
 Indigo surfaces, unbleached-linen text and madder borders carry through the bar, menus, launcher, notifications and authentication dialogs. Selected rows use a solid woad background. The bar sets linen text on indigo (`#1F2A3F`), which also tints the mist Omarchy lays behind a clear bar. `shell.toml` defines the appearance; personal shell settings take precedence.
 
+## Desktop previews
+
+Captured live on **Omarchy 4.6.0** at 1744 × 981 with the Acanthus scroll wallpaper. Click the screenshot to open it at full size.
+
+[![Kelmscott with git log, Neovim and the terminal palette](preview.png)](preview.png)
+
 ## Palette
 
 ![Kelmscott palette](docs/palette.svg)
