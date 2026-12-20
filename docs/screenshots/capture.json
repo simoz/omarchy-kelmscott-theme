@@ -1,0 +1,14 @@
+{
+  "name": "Kelmscott",
+  "omarchy_version": "4.6.0.r8904.g851c554-1",
+  "hyprland_version": "v0.57.2",
+  "captured_at": "2026-12-20T08:42:00Z",
+  "resolution": { "width": 1744, "height": 981, "scale": 1 },
+  "backgrounds": {
+    "preview": "02-acanthus-scroll.webp",
+    "desktop": "01-thrushes.webp",
+    "terminal": "01-thrushes.webp",
+    "menu": "01-thrushes.webp"
+  },
+  "note": "Live captures from a running Omarchy session at native 16:9. preview.png is the overview capture. No system monitor is shown, so no usernames, processes or network details."
+}

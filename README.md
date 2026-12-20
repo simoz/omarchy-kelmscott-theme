@@ -53,9 +53,15 @@ Indigo surfaces, unbleached-linen text and madder borders carry through the bar,
 
 ## Desktop previews
 
-Captured live on **Omarchy 4.6.0** at 1744 × 981 with the Acanthus scroll wallpaper. Click the screenshot to open it at full size.
+Captured live on **Omarchy 4.6.0** at 1744 × 981: the overview uses Acanthus scroll, the other screenshots Thrushes and strawberries. Click a screenshot to open it at full size.
 
 [![Kelmscott with git log, Neovim and the terminal palette](preview.png)](preview.png)
+
+| Desktop | Terminal |
+| --- | --- |
+| [![Kelmscott desktop with Thrushes and strawberries](docs/screenshots/desktop.webp)](docs/screenshots/desktop.webp) | [![Kelmscott terminal palette](docs/screenshots/terminal.webp)](docs/screenshots/terminal.webp) |
+| **Omarchy menu** | |
+| [![Kelmscott Omarchy menu](docs/screenshots/menu.webp)](docs/screenshots/menu.webp) | |
 
 ## Palette
 
