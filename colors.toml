@@ -1,0 +1,32 @@
+# Kelmscott — indigo-discharge ground, unbleached-linen text, madder accent and woad selection.
+mode = "dark"
+
+accent = "#E07F6C"
+selection = "#34456A"
+muted = "#ADA68F"
+
+background = "#151D2C"
+dark_background = "#111826"
+darker_background = "#0D131F"
+lighter_background = "#1F2A3F"
+
+foreground = "#E9E0CA"
+dark_foreground = "#BDB5A0"
+light_foreground = "#DCD3BC"
+bright_foreground = "#F5EEDD"
+
+red = "#E07A6B"
+yellow = "#DDBD62"
+orange = "#E2945E"
+green = "#A1B784"
+cyan = "#82B8B2"
+blue = "#93ACDB"
+magenta = "#D58BB5"
+brown = "#C29A72"
+
+bright_red = "#EC9283"
+bright_yellow = "#E9CD7C"
+bright_green = "#B5CA98"
+bright_cyan = "#9ACAC4"
+bright_blue = "#AABFE6"
+bright_magenta = "#E2A2C6"

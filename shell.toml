@@ -1,0 +1,131 @@
+# Kelmscott shell appearance for Omarchy 4.
+# Colors match colors.toml; personal layout and font settings remain machine-level.
+
+[bar]
+# Indigo surface: also tints the mist Omarchy lays behind a clear bar.
+background = "#1F2A3F"
+background-alpha = 1.0
+text = "#E9E0CA"
+active = "#E07A6B"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "#E07F6C"
+active-border-foreground = "#E9E0CA"
+
+[controls]
+normal-color = "#E9E0CA"
+normal-fill-alpha = 0.04
+normal-border = "#E9E0CA"
+normal-border-width = 1
+normal-border-alpha = 0.4
+hover-cursor-color = "#E9E0CA"
+hover-cursor-fill-alpha = 0.08
+hover-cursor-border = "#E9E0CA"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.25
+focus-color = "#E9E0CA"
+focus-fill-alpha = 0.08
+focus-border = "#E07F6C"
+focus-border-width = 1
+focus-border-alpha = 1.0
+selected-color = "#E9E0CA"
+selected-fill-alpha = 0.18
+selected-border = "#E9E0CA"
+selected-border-width = 0
+selected-border-alpha = 1.0
+pressed-fill-alpha = 0.22
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#1F2A3F"
+background-alpha = 1.0
+text = "#E9E0CA"
+border = "#E07F6C"
+border-alpha = 1.0
+
+[tooltip]
+background = "#1F2A3F"
+background-alpha = 1.0
+text = "#E9E0CA"
+border = "#E07F6C"
+border-alpha = 1.0
+
+[notifications]
+background = "#1F2A3F"
+background-alpha = 1.0
+text = "#E9E0CA"
+border = "#E07F6C"
+border-alpha = 1.0
+countdown = "#E07F6C"
+
+[launcher]
+background = "#1F2A3F"
+background-alpha = 1.0
+text = "#E9E0CA"
+border = "#E07F6C"
+border-alpha = 1.0
+scrim = "#151D2C"
+scrim-alpha = 0.5
+selected-background = "#34456A"
+selected-background-alpha = 1.0
+selected-text = "#E9E0CA"
+selected-border = "#E07F6C"
+selected-border-alpha = 1.0
+
+[menu]
+background = "#1F2A3F"
+background-alpha = 1.0
+text = "#E9E0CA"
+border = "#E07F6C"
+border-alpha = 1.0
+scrim = "#151D2C"
+scrim-alpha = 0.5
+selected-background = "#34456A"
+selected-background-alpha = 1.0
+selected-text = "#E9E0CA"
+selected-border = "#E07F6C"
+selected-border-alpha = 1.0
+
+[polkit]
+background = "#1F2A3F"
+background-alpha = 1.0
+text = "#E9E0CA"
+text-error = "#E07A6B"
+border = "#E07F6C"
+border-error = "#E07A6B"
+border-alpha = 1.0
+scrim = "#151D2C"
+scrim-alpha = 0.5
+accent = "#E07F6C"
+
+[lock]
+background = "#1F2A3F"
+background-alpha = 1.0
+text = "#E9E0CA"
+placeholder = "#ADA68F"
+text-error = "#E07A6B"
+border = "#E07F6C"
+border-active = "#E07F6C"
+border-error = "#E07A6B"
+border-alpha = 1.0
+selection = "#34456A"
+selection-alpha = 1.0
+
+[image-picker]
+scrim = "#151D2C"
+scrim-alpha = 0.5
+text = "#E9E0CA"
+selected-border = "#E07F6C"
+selected-border-alpha = 1.0
+unselected-border = "#E9E0CA"
+unselected-border-alpha = 0.28
